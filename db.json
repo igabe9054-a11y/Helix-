@@ -1,0 +1,44 @@
+{
+  "posts": [
+    {
+      "text": "Hello",
+      "username": "Igabe",
+      "createdAt": "2026-06-16T08:07:06.736Z"
+    },
+    {
+      "text": "My first real post",
+      "username": "Igabe",
+      "createdAt": "2026-06-16T08:07:26.970Z"
+    },
+    {
+      "text": "My first real post",
+      "username": "Igabe",
+      "createdAt": "2026-06-16T08:32:32.565Z"
+    },
+    {
+      "text": "Hello Helix",
+      "username": "Igabe",
+      "createdAt": "2026-06-16T08:51:42.656Z"
+    },
+    {
+      "text": "Like test",
+      "username": "Igabe",
+      "createdAt": "2026-06-16T12:01:29.403Z"
+    },
+    {
+      "text": "Like test",
+      "username": "Igabe",
+      "createdAt": "2026-06-16T12:03:55.686Z"
+    }
+  ],
+  "users": [
+    {
+      "username": "Igabe",
+      "password": "1234"
+    },
+    {
+      "username": "test",
+      "password": "1234"
+    }
+  ]
+}

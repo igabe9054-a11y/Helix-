@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Helix</title>
+</head>
+<body>
+
+<h2>Create Post</h2>
+
+<input id="text" placeholder="Write something..." />
+<input id="username" placeholder="Username" />
+<button onclick="sendPost()">Post</button>
+
+<h2>Posts</h2>
+<div id="posts"></div>
+
+<script>
+async function sendPost() {
+  const text = document.getElementById("text").value;
+  const username = document.getElementById("username").value;
+
+  await fetch("http://localhost:5000/posts", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify({ text, username })
+  });
+
+  loadPosts();
+}
+
+async function loadPosts() {
+  const res = await fetch("http://localhost:5000/posts");
+  const data = await res.json();
+
+  const postsDiv = document.getElementById("posts");
+  postsDiv.innerHTML = "";
+
+  data.forEach(p => {
+    postsDiv.innerHTML += `<p><b>${p.username}</b>: ${p.text}</p>`;
+  });
+}
+
+loadPosts();
+</script>
+
+</body>
+</html>
